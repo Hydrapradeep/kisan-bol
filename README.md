@@ -6,8 +6,6 @@ Voice-first AI assistant for small farmers in India. Speak in Kannada, Hindi, Te
 
 Kisan Bol is built for small and marginal farmers who can speak well but find reading and typing difficult. A farmer taps one big microphone button and asks in their own language, for example *"aaj tamatar ka rate kya hai"*. The app repeats what it understood, asks for a yes or no, and then answers by voice and in large text.
 
-**Live demo:** https://hydrapradeep.github.io/kisan-bol/
-
 ## The problem
 
 Farmers make costly decisions every day: when to harvest, where to sell, what to spray on a sick plant. The information exists, but it sits in apps and websites that need reading and typing. So many farmers depend on middlemen and guesswork, and one wrong day of selling can cost thousands of rupees.
